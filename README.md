@@ -30,7 +30,7 @@ The `alpha-evolve-loop` description follows its [public README](https://github.c
 
 ## Organization images
 
-The locally hosted `logo-*.jpg` files come from the official organization pages linked from the owner's LinkedIn Experience and Education records. The homepage includes company logos and university logos; the full Experience page includes all seven organizations and all three schools. Each logo links to its corresponding organization page. Marks belong to their respective organizations and identify the owner's work or education history.
+The locally hosted `logo-*.jpg` files come from the official organization pages linked from the owner's LinkedIn Experience and Education records. The exception is `logo-stanford.jpg`, the Stanford block S from stanford.edu (its 180×180 touch icon, scaled to 100×100), which links to Stanford University's LinkedIn page. The homepage includes company logos and university logos; the full Experience page includes all seven organizations and all three schools. Each logo links to its corresponding organization page. Marks belong to their respective organizations and identify the owner's work or education history.
 
 The Chengdu Foreign Languages School image is displayed as its central emblem through a CSS clip, with the school name written in English beside it, to preserve the English-only presentation. Logo files are hosted with the site instead of relying on expiring LinkedIn CDN URLs.
 
